@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Eclipso — Theme Toggle</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=DM+Sans:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <nav class="navbar">
+      <div class="nav-logo">✦ Eclipso</div>
+      <div class="nav-links">
+        <a href="#">Home</a>
+        <a href="#">Work</a>
+        <a href="#">About</a>
+      </div>
+      <button class="toggle-btn" id="themeToggle" aria-label="Toggle theme">
+        <span class="toggle-track">
+          <span class="toggle-thumb">
+            <span class="icon sun">🌞</span>
+            <span class="icon moon">🌙</span>
+          </span>
+        </span>
+        <span class="toggle-label" id="toggleLabel">Dark Mode</span>
+      </button>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-badge">Adaptive Interface</div>
+      <h1 class="hero-title">Designed for<br /><em>every light.</em></h1>
+      <p class="hero-sub">
+        A seamless experience whether you're in sunlight or the dark of night.
+        Your preference is remembered — always.
+      </p>
+      <div class="hero-actions">
+        <button class="btn btn-primary">Explore Work</button>
+        <button class="btn btn-ghost">Read More →</button>
+      </div>
+    </section>
+
+    <!-- CARDS -->
+    <section class="cards-section">
+      <h2 class="section-title">Featured Projects</h2>
+      <div class="cards-grid">
+        <div class="card">
+          <div class="card-tag">Design System</div>
+          <h3>Helios UI</h3>
+          <p>
+            A modular component library built for scale — tokens, accessibility,
+            and motion baked in from the start.
+          </p>
+          <a href="#" class="card-link">View Project →</a>
+        </div>
+
+        <div class="card card--accent">
+          <div class="card-tag">Web App</div>
+          <h3>Orbit Dashboard</h3>
+          <p>
+            Real-time analytics that adapts to your workflow. Dark-first,
+            performance-focused, delightfully fast.
+          </p>
+          <a href="#" class="card-link">View Project →</a>
+        </div>
+
+        <div class="card">
+          <div class="card-tag">Branding</div>
+          <h3>Nova Identity</h3>
+          <p>
+            A full visual identity system for a fintech startup — wordmark,
+            motion, and design language guidelines.
+          </p>
+          <a href="#" class="card-link">View Project →</a>
+        </div>
+      </div>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>
